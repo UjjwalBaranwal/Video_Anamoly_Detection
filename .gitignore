@@ -1,0 +1,118 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Build directories
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# Machine Learning / Deep Learning
+# ==========================================
+
+# Model checkpoints and weights
+*.ckpt
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
+*.pb
+*.onnx
+*.tflite
+*.model
+
+# TensorBoard, wandb, and MLflow logs
+logs/
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Data and datasets
+data/
+datasets/
+input/
+outputs/
+results/
+predictions/
+*.csv
+*.tsv
+*.txt
+*.json
+*.zip
+*.tar
+*.tar.gz
+*.npz
+*.npy
+*.mat
+
+# Large notebooks or generated files
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+.ipynb_checkpoints/
+
+# ==========================================
+# System / IDE / Editor Files
+# ==========================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# VS Code / JetBrains / Jupyter
+.vscode/
+.idea/
+.spyproject/
+jupyter_notebook_config.py
+
+# ==========================================
+# Environment and config
+# ==========================================
+.env
+*.env
+*.ini
+*.cfg
+*.yaml
+*.yml
+
+# ==========================================
+# Logs and temp files
+# ==========================================
+*.log
+*.out
+*.err
+nohup.out
+
+# ==========================================
+# Checkpoints, caches, misc
+# ==========================================
+.cache/
+.tmp/
+temp/
+__MACOSX/

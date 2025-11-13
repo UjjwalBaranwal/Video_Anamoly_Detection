@@ -1,0 +1,4 @@
+conda activate D:\dummy\genAI_learning\venv
+
+
+tensorboard --logdir=./logs
